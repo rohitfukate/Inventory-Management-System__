@@ -1,0 +1,24 @@
+# Inventory Management System
+
+Full-stack demo with:
+
+- Backend: Django + DRF + PostgreSQL  
+- Frontend: Next.js + Tailwind  
+- Features: Full CRUD, dashboard/report, third-party API integration  
+
+---
+
+## Live Deployment
+
+- Frontend (UI): https://inventory-frontend.vercel.app  
+- Backend (API): https://inventory-backend.onrender.com  
+
+---
+
+## Local Setup
+
+### 1️⃣ Clone Repo
+
+```bash
+git clone https://github.com/your-username/inventory-management-system.git
+cd inventory-management-system
